@@ -6,6 +6,7 @@ export async function build(options: RunOptions) {
 		...options,
 		repo: 'sveltejs/language-tools',
 		branch: 'master',
+		commit: 'ea07dd6d65c6e5b3943a79b907162e92e5a091f4',
 		beforeBuild: 'bootstrap',
 		build: ['build', 'pnpm --dir packages/svelte-check build'],
 	})
